@@ -40,7 +40,8 @@ Nous ne sommes pas affilié à Smogon.
 
 Statistik est développé dans le cadre d'un projet universitaire. Il s'agit d'une SAÉ (Situation d'Apprentissage et d'Évaluation) du premier semestre de seconde année de BUT MMI (Métiers du Multimédias et de l'Internet).
 
-Il constitue une mise en pratique de méthodes de traitement, d'analyse et de visualisation de données à travers un cas d'étude issu de l'univers compétitif Pokémon.
+Étant en parcours créatif, nous avons mis un point d'honneur sur les visuels du site avec des assets originaux aidant à la visualisation de chaque pokémon.
+
 
 ## Références
 

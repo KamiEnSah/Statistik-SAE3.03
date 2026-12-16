@@ -1,0 +1,45 @@
+<svg width="43" height="113" viewBox="0 0 43 113" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_188_202)">
+<rect width="42.9545" height="113" fill="white"/>
+<rect width="43" height="113" fill="#CAC9DA"/>
+<path d="M24.4999 12C21.2999 8.4 18.1665 2.5 16.9999 0H10.4999C11.4999 2.5 12.8999 11 10.4999 25C5.35677 55 17.0001 57 26.4999 52C25.8332 51.3333 23.8999 48.9 21.4999 44.5C18.4999 39 28.4999 16.5 24.4999 12Z" fill="#6B4A53"/>
+<mask id="mask0_188_202" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="9" y="0" width="18" height="55">
+<path d="M24.4999 12C21.2999 8.4 18.1665 2.5 16.9999 0H10.4999C11.4999 2.5 12.8999 11 10.4999 25C5.35677 55 17.0001 57 26.4999 52C25.8332 51.3333 23.8999 48.9 21.4999 44.5C18.4999 39 28.4999 16.5 24.4999 12Z" fill="#6B4A53"/>
+</mask>
+<g mask="url(#mask0_188_202)">
+<path d="M18 11.5L9 9.33494V13.6651L18 11.5Z" fill="#F7F6F8"/>
+<path d="M16 17.5L8.5 15.3349V19.6651L16 17.5Z" fill="#F7F6F8"/>
+<path d="M15 23.5L7.5 21.3349V25.6651L15 23.5Z" fill="#F7F6F8"/>
+<path d="M14 29.5L6.5 27.3349V31.6651L14 29.5Z" fill="#F7F6F8"/>
+<path d="M13 35.5L5.5 33.3349V37.6651L13 35.5Z" fill="#F7F6F8"/>
+<path d="M13 41.5L5.5 39.3349V43.6651L13 41.5Z" fill="#F7F6F8"/>
+</g>
+<path d="M31 28C31 28 32.7896 29.316 33.5 30.5C35 33 37 40 37 40H31V28Z" fill="#F7F6F8"/>
+<mask id="stroke0_188_202" maskUnits="userSpaceOnUse" x="30" y="26" width="9" height="15" fill="black">
+<rect fill="white" x="30" y="26" width="9" height="15"/>
+<path d="M31 28C31 28 32.7896 29.316 33.5 30.5C35 33 37 40 37 40H31V28Z"/>
+</mask>
+<path d="M31 28V40H37C37 40 35 33 33.5 30.5C32.7896 29.316 31 28 31 28Z" stroke-width="2" stroke="#A79BB3" mask="url(#stroke0_188_202)"/>
+<mask id="mask1_188_202" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="31" y="28" width="6" height="12">
+<path d="M31 28C31 28 32.7896 29.316 33.5 30.5C35 33 37 40 37 40H31V28Z" fill="#F7F6F8"/>
+</mask>
+<g mask="url(#mask1_188_202)">
+<ellipse cx="33.5" cy="31" rx="4.5" ry="4" fill="#6DB483"/>
+<ellipse cx="32.5" cy="29" rx="3.5" ry="2" fill="#295336"/>
+</g>
+<line x1="27.7" y1="3.1" x2="30.1" y2="6.3" stroke-linecap="round" stroke="#A79BB3"/>
+<line x1="29.7764" y1="26.5528" x2="31.7764" y2="25.5528" stroke="#A79BB3"/>
+<line x1="38.5257" y1="43.1581" x2="37.5257" y2="40.1581" stroke="#A79BB3"/>
+<path d="M20.5 71C11.3 70.6 3 64.8333 0 62V115H43.5V77.5L36.5 66C33.6667 66.1667 27.6 66.9 26 68.5C24.4 70.1 21.6667 70.8333 20.5 71Z" fill="url(#paint0_linear_188_202)"/>
+<path d="M45.8578 81.2071L36.7035 65.9498C33.5092 66.1372 26.2984 67.3309 23.0092 70.6064C19.7199 73.8819 6.2994 67.2736 0.000294751 63.56" stroke-width="2" stroke="#A79BB3"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_188_202" x1="21.5" y1="88" x2="23" y2="67.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CAC9DA" stop-opacity="0"/>
+<stop offset="1" stop-color="#A79BB3"/>
+</linearGradient>
+<clipPath id="clip0_188_202">
+<rect width="42.9545" height="113" fill="white"/>
+</clipPath>
+</defs>
+</svg>

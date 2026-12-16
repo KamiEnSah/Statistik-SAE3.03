@@ -1,0 +1,32 @@
+<svg width="43" height="113" viewBox="0 0 43 113" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_158_426)">
+<rect width="42.9545" height="113" fill="white"/>
+<rect width="43" height="113" fill="url(#paint0_linear_158_426)"/>
+<rect width="43" height="13.8154" fill="#CFC98D"/>
+<rect width="4.23769" height="13.3651" transform="matrix(0.878049 0.478571 -0.274587 0.961562 12.6699 8.28925)" fill="#CFC98D"/>
+<rect width="4.06915" height="13.6886" transform="matrix(0.963956 -0.266061 0.143121 0.989705 15 7.9903)" fill="#CFC98D"/>
+<rect width="4.01241" height="13.7929" transform="matrix(0.99349 0.113921 -0.0599701 0.9982 22.8271 11.0523)" fill="#CFC98D"/>
+<rect width="4.00282" height="13.8103" transform="matrix(0.998519 -0.0543978 0.0285314 0.999593 28 8.50696)" fill="#CFC98D"/>
+<rect width="4.41162" height="36.6939" transform="matrix(0.791396 -0.611304 0.375147 0.926965 31 8.22296)" fill="#CFC98D"/>
+<rect width="4.41162" height="36.6939" transform="matrix(-0.791396 -0.611304 -0.375147 0.926965 10.2568 10.9861)" fill="#CFC98D"/>
+<rect y="10" width="43" height="2" fill="#242321"/>
+<rect x="17" y="8.06702" width="2" height="4" transform="rotate(-32.2437 17 8.06702)" fill="#242321"/>
+<rect x="22.3286" y="7" width="2" height="4" transform="rotate(19.3985 22.3286 7)" fill="#242321"/>
+<rect y="95" width="43" height="18" fill="#211C1C"/>
+<rect y="93" width="43" height="4" fill="#634923"/>
+<path d="M22 93H44.5V115H11.5L22 93Z" fill="#D9D9D9"/>
+<path d="M47 109.968C39 112.985 23.5 101.985 33.3587 95.5028C42 91.4852 41.5 112.985 25.5 108.985C17.3687 106.456 20.4848 98.3323 24.3736 98.8382C28.2625 99.3441 29.6768 110.473 12 111.485" stroke="#211C1C"/>
+<path d="M18 45C19.6667 45.8333 23.9 46.8 27.5 44" stroke-width="2" stroke="#CFC98D"/>
+<path d="M31.3867 42C28.6907 40.4379 24.4443 35.8556 29.0277 30.0237C32.7348 25.858 34.0828 35.7515 32.0607 35.7515C30.0387 35.7515 29.3647 34.7101 29.7017 32.6272" stroke-width="2" stroke="#CFC98D"/>
+<path d="M14.3867 42C11.6907 40.4379 7.44433 35.8556 12.0277 30.0237C15.7348 25.858 17.0828 35.7515 15.0607 35.7515C13.0387 35.7515 12.3647 34.7101 12.7017 32.6272" stroke-width="2" stroke="#CFC98D"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_158_426" x1="22" y1="50" x2="24" y2="108.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#6AA568"/>
+<stop offset="1" stop-color="#2C7E37"/>
+</linearGradient>
+<clipPath id="clip0_158_426">
+<rect width="42.9545" height="113" fill="white"/>
+</clipPath>
+</defs>
+</svg>

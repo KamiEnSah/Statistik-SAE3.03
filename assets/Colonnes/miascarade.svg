@@ -1,0 +1,42 @@
+<svg width="43" height="113" viewBox="0 0 43 113" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_158_1083)">
+<rect width="42.9545" height="113" fill="white"/>
+<rect width="43" height="113" fill="#E7F2D9"/>
+<path d="M-7.5 11.5L1.5 -7.5L21.5 8V20V32L9 34L-3 40V29.2537L2.5 22.5L-7.5 11.5Z" fill="#243218"/>
+<path d="M56.5 7L46 -9.5L21.5 8V20V32L34 34L46 40V29.2537L40.5 22.5L56.5 7Z" fill="#243218"/>
+<path d="M45 49L-0.0515464 48L-1 87L21.7629 56L43.5773 87L45 49Z" fill="#243218"/>
+<ellipse cx="3.5" cy="48.5" rx="11.5" ry="5.5" fill="#D35A83"/>
+<ellipse cx="21.5" cy="50.5" rx="11.5" ry="5.5" fill="#D35A83"/>
+<ellipse cx="39.5" cy="49.5" rx="11.5" ry="5.5" fill="#D35A83"/>
+<path d="M21.5 35L26.2631 32H16.7369L21.5 35Z" fill="#D35A83"/>
+<path d="M17.5 19.9034L21.5991 12.9474L25.0357 19.9034L21.5989 26.2798L17.5 19.9034Z" fill="#2B7839"/>
+<path d="M6.41846 24.7729L10.2801 18.2198L13.5176 24.7729L10.2799 30.7798L6.41846 24.7729Z" fill="#2B7839"/>
+<path d="M30.6383 25.3329L34.5 18.7798L37.7375 25.3329L34.4998 31.3398L30.6383 25.3329Z" fill="#2B7839"/>
+<path d="M28.5 27C28.5 29.0184 31.4102 30.6547 35 30.6547C38.5899 30.6547 41.5 29.0184 41.5 27H28.5Z" fill="white"/>
+<path d="M28.5 27C28.5 29.0184 31.4102 30.6547 35 30.6547C38.5899 30.6547 41.5 29.0184 41.5 27H28.5Z" fill="white"/>
+<path d="M17 27C17 29.0184 14.0898 30.6547 10.5 30.6547C6.91015 30.6547 4 29.0184 4 27H17Z" fill="white"/>
+<path d="M17 27C17 29.0184 14.0898 30.6547 10.5 30.6547C6.91015 30.6547 4 29.0184 4 27H17Z" fill="white"/>
+<path d="M9 37L10.5 39.5L13 39L15.5 42L21.5 39L27 42L30 39L33 39.5L35 37" stroke="#8FA277"/>
+<mask id="mask0_158_1083" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="28" y="27" width="14" height="4">
+<path d="M28.5 27C28.5 29.0184 31.4102 30.6547 35 30.6547C38.5899 30.6547 41.5 29.0184 41.5 27H28.5Z" fill="white"/>
+<path d="M28.5 27C28.5 29.0184 31.4102 30.6547 35 30.6547C38.5899 30.6547 41.5 29.0184 41.5 27H28.5Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_158_1083)">
+<circle cx="35" cy="28" r="3" fill="#D35A83"/>
+<ellipse cx="35" cy="28.5" rx="1" ry="1.5" fill="#2C2C2C"/>
+</g>
+<mask id="mask1_158_1083" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="4" y="27" width="14" height="4">
+<path d="M17 27C17 29.0184 14.0898 30.6547 10.5 30.6547C6.91015 30.6547 4 29.0184 4 27H17Z" fill="white"/>
+<path d="M17 27C17 29.0184 14.0898 30.6547 10.5 30.6547C6.91015 30.6547 4 29.0184 4 27H17Z" fill="white"/>
+</mask>
+<g mask="url(#mask1_158_1083)">
+<circle cx="11" cy="28" r="3" fill="#D35A83"/>
+<ellipse cx="11" cy="28.5" rx="1" ry="1.5" fill="#2C2C2C"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_158_1083">
+<rect width="42.9545" height="113" fill="white"/>
+</clipPath>
+</defs>
+</svg>

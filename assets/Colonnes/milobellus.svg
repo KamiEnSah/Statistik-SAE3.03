@@ -1,0 +1,49 @@
+<svg width="43" height="113" viewBox="0 0 43 113" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g clip-path="url(#clip0_210_1039)">
+<rect width="42.9545" height="113" fill="white"/>
+<rect width="43" height="113" fill="#FAEDCA"/>
+<rect y="37" width="43" height="17" fill="url(#paint0_linear_210_1039)"/>
+<path d="M30 88.4844L17.5 92L9 97.5L6 109.5H19.5L23 100.5L30 88.4844Z" fill="#3C9DC0"/>
+<path d="M13 80.5L0 90C2 92.5 6.6 97.5 9 97.5L17.5 92L13 80.5Z" fill="#3C9DC0"/>
+<path d="M43 92L33.5 87.5L30 88.4844L23 100.5L30 109.5L36.5 107.75L43 106V92Z" fill="#3C9DC0"/>
+<path d="M19.5 109.5H6L0 113.5H21.5L19.5 109.5Z" fill="#3C9DC0"/>
+<path d="M30 109.5V113.5H43L36.5 107.75L30 109.5Z" fill="#3C9DC0"/>
+<path d="M43 106L36.5 107.75L43 113.5V112.5V106Z" fill="#3C9DC0"/>
+<path d="M6 109.5L9 97.5C6.6 97.5 2 92.5 0 90V103.5L6 109.5Z" fill="#3C9DC0"/>
+<path d="M6 109.5L0 103.5V113.5L6 109.5Z" fill="#3C9DC0"/>
+<path d="M30 109.5L23 100.5L19.5 109.5L21.5 113.5H30V109.5Z" fill="#BA3853"/>
+<path d="M0 103.5V90L13 80.5L17.5 92M0 90C2 92.5 6.6 97.5 9 97.5M17.5 92L30 88.4844M17.5 92L9 97.5M43 106V92L33.5 87.5L30 88.4844M43 106L36.5 107.75M30 113.5C32.8 113.5 39.8333 113.5 43 113.5V112.5V106M30 109.5L23 100.5M30 109.5V113.5M30 109.5L36.5 107.75M19.5 109.5L23 100.5L30 88.4844M19.5 109.5H6M19.5 109.5L21.5 113.5M6 109.5L9 97.5M6 109.5L0 103.5M6 109.5L0 113.5M21.5 113.5H0V103.5M21.5 113.5H30M30 113.5H43M36.5 107.75L43 113.5" stroke-width="2" stroke="#424242"/>
+<path d="M34 19H43V94L41 92L38.5 96.5L36 92L34 94V19Z" fill="#E67A7F"/>
+<path d="M0 19H9V94L7 92L4.5 96.5L2 92L0 94V19Z" fill="#E67A7F"/>
+<path d="M44 21.873C44 29.5349 31 46 21.5 46C12 46 -1 29.5349 -1 21.873C-1 14.2112 9.07359 8 21.5 8C33.9264 8 44 14.2112 44 21.873Z" fill="#FAEDCA"/>
+<path d="M36 23C37.2357 25.7748 36.4831 29.4732 33.9026 30.6224C31.3221 31.7716 28.7357 30.2748 27.5 27.5L36 23Z" fill="#C0006A"/>
+<path d="M7.02595 22C5.35489 24.5366 5.91251 27.8527 8.27143 29.4067C10.6304 30.9607 13.8973 30.1642 15.5684 27.6276L7.02595 22Z" fill="#C0006A"/>
+<circle cx="32" cy="27" r="2.25" fill="white" stroke-width="1.5" stroke="black"/>
+<circle cx="11" cy="26" r="2.25" fill="white" stroke-width="1.5" stroke="black"/>
+<use xlink:href="#stroke0_210_1039" fill="#E67A7F"/>
+<use xlink:href="#stroke0_210_1039" fill="#E67A7F"/>
+<use xlink:href="#stroke1_210_1039" fill="#E67A7F"/>
+<use xlink:href="#stroke1_210_1039" fill="#E67A7F"/>
+<rect x="25" y="25.0144" width="39.913" height="4.97405" transform="rotate(-35.2127 25 25.0144)" fill="url(#paint1_linear_210_1039)"/>
+<rect width="39.913" height="4.97405" transform="matrix(-0.817017 -0.576614 -0.576614 0.817017 18.4775 25.0144)" fill="url(#paint2_linear_210_1039)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_210_1039" x1="21.4504" y1="54" x2="21.5002" y2="36.9999" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FAEDCA"/>
+<stop offset="1" stop-color="#CD9A6E"/>
+</linearGradient>
+<linearGradient id="paint1_linear_210_1039" x1="25" y1="27.5014" x2="64.913" y2="27.5014" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FAEDCA"/>
+<stop offset="1" stop-color="#E67A7F"/>
+</linearGradient>
+<linearGradient id="paint2_linear_210_1039" x1="0" y1="2.48703" x2="39.913" y2="2.48703" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FAEDCA"/>
+<stop offset="1" stop-color="#E67A7F"/>
+</linearGradient>
+<clipPath id="clip0_210_1039">
+<rect width="42.9545" height="113" fill="white"/>
+</clipPath>
+<path id="stroke0_210_1039" d="M2.6516 -7.08373C2.6516 -7.08373 13.3955 -5.38784 15.1419 1.75878C17.3467 10.7813 10.824 21.4041 10.824 21.4041L-6.55133 13.7165L2.6516 -7.08373Z"/>
+<path id="stroke1_210_1039" d="M40.9005 -6.80577C40.9005 -6.80577 30.1878 -5.03939 28.3764 1.96028C26.0895 10.7973 32.4744 21.1086 32.4744 21.1086L49.8497 13.421L40.9005 -6.80577Z"/>
+</defs>
+</svg>

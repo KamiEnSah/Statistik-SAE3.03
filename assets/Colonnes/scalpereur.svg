@@ -1,0 +1,31 @@
+<svg width="43" height="113" viewBox="0 0 43 113" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_158_553)">
+<rect width="42.9545" height="113" fill="white"/>
+<rect width="43" height="113" fill="#892729"/>
+<rect width="43" height="31" fill="#282828"/>
+<path d="M0 24H10.75L16 27.1667L21.5 24L26.5 27.1667L32.25 24H43V62H0V24Z" fill="#696969"/>
+<rect y="58" width="43" height="15" fill="#282828"/>
+<rect y="58" width="43" height="2" fill="#C8C9CC"/>
+<rect y="72" width="43" height="2" fill="#C8C9CC"/>
+<path d="M30.9995 24H46.9995V53H26.9995L30.9995 24Z" fill="#9F484B"/>
+<path d="M12 24H-4V53H16L12 24Z" fill="#9F484B"/>
+<path d="M41.4995 21L26.9995 53C26.9995 45.8333 27.4995 30 29.4995 26C31.4995 22 38.3328 21.1667 41.4995 21Z" fill="#F5CE64"/>
+<path d="M1.5 21L16 53C16 45.8333 15.5 30 13.5 26C11.5 22 4.66667 21.1667 1.5 21Z" fill="#F5CE64"/>
+<ellipse cx="22" cy="14" rx="35" ry="9" fill="#CC2D27"/>
+<ellipse cx="22" cy="12" rx="35" ry="9" fill="#282828"/>
+<path d="M8 6H35V16.3529C35 16.3529 26.7721 17 21.5 17C16.2279 17 8 16.3529 8 16.3529V6Z" fill="#CC2D27"/>
+<path d="M10 6H33V16.3529C33 16.3529 25.991 17 21.5 17C17.009 17 10 16.3529 10 16.3529V6Z" fill="#F5CE64"/>
+<path d="M31.9995 16L23.9995 13L35.4995 11L31.9995 16Z" fill="white" stroke-width="2" stroke="black"/>
+<path d="M11.5 16L19.5 13L8 11L11.5 16Z" fill="white" stroke-width="2" stroke="black"/>
+<ellipse cx="21.5" cy="4" rx="21.5" ry="9" fill="#282828"/>
+<ellipse cx="21.5" rx="21.5" ry="9" fill="#892729"/>
+<rect x="20" y="-8" width="3" height="27" fill="#F5CE64"/>
+<circle cx="35.9995" cy="42" r="3" fill="#CC2D27"/>
+<circle cx="7" cy="42" r="3" fill="#CC2D27"/>
+</g>
+<defs>
+<clipPath id="clip0_158_553">
+<rect width="42.9545" height="113" fill="white"/>
+</clipPath>
+</defs>
+</svg>

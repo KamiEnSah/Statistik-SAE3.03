@@ -1,0 +1,43 @@
+<svg width="43" height="113" viewBox="0 0 43 113" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_158_690)">
+<rect width="42.9545" height="113" fill="white"/>
+<rect width="43" height="113" fill="#F0EFF6"/>
+<path d="M21.2405 73L1 97.9398L2.48101 118H40V94.6867L21.2405 73Z" fill="#284481"/>
+<path d="M0 -22L6 -7.66372V113H0V-22Z" fill="#284481"/>
+<path d="M37 -7.66372L43 -22V113H37V-7.66372Z" fill="#284481"/>
+<path d="M28.5 10.5L28 14.5L36 10.5L37 6L28.5 10.5Z" fill="#F4D08A"/>
+<path d="M15.5 10.5L16 14.5L8 10.5L7 6L15.5 10.5Z" fill="#F4D08A"/>
+<rect x="8.00879" y="-8" width="21.0151" height="11.8403" transform="rotate(30.4966 8.00879 -8)" fill="#284481"/>
+<rect width="21.0151" height="11.8403" transform="matrix(-0.86166 0.507487 0.507487 0.86166 36.3535 -8)" fill="#284481"/>
+<rect x="17" y="-3" width="10" height="27" fill="#284481"/>
+<mask id="stroke0_158_690" maskUnits="userSpaceOnUse" x="17.0713" y="42" width="27" height="60" fill="black">
+<rect fill="white" x="17.0713" y="42" width="27" height="60"/>
+<path d="M26.0713 72L37.2677 59.0096V84.9904L26.0713 72Z"/>
+</mask>
+<path d="M26.0713 72L37.2677 59.0096V84.9904L26.0713 72Z" stroke-width="12.6" stroke="#284481" mask="url(#stroke0_158_690)"/>
+<mask id="stroke1_158_690" maskUnits="userSpaceOnUse" x="-0.0712891" y="42" width="27" height="60" fill="black">
+<rect fill="white" x="-0.0712891" y="42" width="27" height="60"/>
+<path d="M17.9287 72L6.73227 59.0096L6.73227 84.9904L17.9287 72Z"/>
+</mask>
+<path d="M17.9287 72L6.73227 59.0096L6.73227 84.9904L17.9287 72Z" stroke-width="12.6" stroke="#284481" mask="url(#stroke1_158_690)"/>
+<mask id="stroke2_158_690" maskUnits="userSpaceOnUse" x="17.0713" y="4" width="27" height="60" fill="black">
+<rect fill="white" x="17.0713" y="4" width="27" height="60"/>
+<path d="M26.0713 34L37.2677 21.0096V46.9904L26.0713 34Z"/>
+</mask>
+<path d="M26.0713 34L37.2677 21.0096V46.9904L26.0713 34Z" stroke-width="12.6" stroke="#284481" mask="url(#stroke2_158_690)"/>
+<mask id="stroke3_158_690" maskUnits="userSpaceOnUse" x="-0.0712891" y="4" width="27" height="60" fill="black">
+<rect fill="white" x="-0.0712891" y="4" width="27" height="60"/>
+<path d="M17.9287 34L6.73227 21.0096L6.73227 46.9904L17.9287 34Z"/>
+</mask>
+<path d="M17.9287 34L6.73227 21.0096L6.73227 46.9904L17.9287 34Z" stroke-width="12.6" stroke="#284481" mask="url(#stroke3_158_690)"/>
+<line x1="1" y1="52.85" x2="39" y2="52.85" stroke-width="6.3" stroke="#284481"/>
+<path d="M7.5 96L18.5 82.5V118H7.5V96Z" fill="#B2544F"/>
+<path d="M37 95.5L26 82V117.5H37V95.5Z" fill="#B2544F"/>
+<path d="M6 16C11.3333 23.6667 25.3 34.4 38.5 16" stroke-width="6" stroke="#284481"/>
+</g>
+<defs>
+<clipPath id="clip0_158_690">
+<rect width="42.9545" height="113" fill="white"/>
+</clipPath>
+</defs>
+</svg>

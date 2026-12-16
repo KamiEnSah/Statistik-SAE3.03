@@ -1,0 +1,38 @@
+<svg width="43" height="113" viewBox="0 0 43 113" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g clip-path="url(#clip0_193_129)">
+<rect width="42.9545" height="113" fill="#7C73B7"/>
+<path d="M22 0V31" stroke-width="0.5" stroke="#565084"/>
+<path d="M22 30L22 113" stroke-width="0.5" stroke="#565084"/>
+<path d="M-19 15L4 38" stroke-width="0.5" stroke="#565084"/>
+<path d="M48.8262 87L32.8262 71" stroke-width="0.5" stroke="#565084"/>
+<path d="M61 15L38 38" stroke-width="0.5" stroke="#565084"/>
+<path d="M-6.82617 87L9.17383 71" stroke-width="0.5" stroke="#565084"/>
+<path d="M21.5 34L36.7028 40.2972L43 55.5L36.7028 70.7028L21.5 77L6.2972 70.7028L0 55.5L6.2972 40.2972L21.5 34Z" fill="#D9BE65"/>
+<mask id="stroke0_193_129" fill="white">
+<path d="M21.5 34L36.7028 40.2972L43 55.5L36.7028 70.7028L21.5 77L6.2972 70.7028L0 55.5L6.2972 40.2972L21.5 34Z"/>
+</mask>
+<path d="M21.5 34L36.7028 40.2972L43 55.5L36.7028 70.7028L21.5 77L6.2972 70.7028L0 55.5L6.2972 40.2972L21.5 34Z" stroke="#A76522" mask="url(#stroke0_193_129)"/>
+<rect x="-3.85" y="54.15" width="49.7" height="3.7" fill="#DABC63" stroke-width="0.3" stroke="#A76522"/>
+<rect x="20.15" y="31.15" width="3.7" height="49.7" fill="#DABC63" stroke-width="0.3" stroke="#A76522"/>
+<path d="M39.9715 38.8284L4.82826 73.9716L2.21196 71.3553L37.3552 36.2121L39.9715 38.8284Z" fill="#DABC63" stroke-width="0.3" stroke="#A76522"/>
+<path d="M2.21213 38.8284L37.3553 73.9716L39.9716 71.3553L4.82843 36.2121L2.21213 38.8284Z" fill="#DABC63" stroke-width="0.3" stroke="#A76522"/>
+<use xlink:href="#stroke1_193_129" fill="#DA4267"/>
+<mask id="stroke2_193_129" fill="white">
+<use xlink:href="#stroke1_193_129"/>
+</mask>
+<path d="M7.07906 49.6422L15.6423 41.0789L27.7526 41.0789L36.3158 49.6422L36.3158 61.7524L27.7526 70.3157L15.6423 70.3157L7.07906 61.7524L7.07906 49.6422Z" stroke="#9F1E3D" mask="url(#stroke2_193_129)"/>
+<use xlink:href="#stroke3_193_129" fill="#E57B8F"/>
+<mask id="stroke4_193_129" fill="white">
+<use xlink:href="#stroke3_193_129"/>
+</mask>
+<path d="M12.0234 51.7133L17.7134 46.0234L25.7602 46.0234L31.4501 51.7133L31.4501 59.7601L25.7602 65.4501L17.7134 65.4501L12.0234 59.7601L12.0234 51.7133Z" stroke="#9F1E3D" mask="url(#stroke4_193_129)"/>
+<path d="M7.5 50L12.5 52M15.5 41.5L18 46.5M27.5 41.5L25.5 46.5M36 50L31 52M36 61.5L31 59.5M27.5 70L25.5 65M15.5 70L18 65M7.5 61.5L12.5 59.5" stroke-width="0.5" stroke="#9F1E3D"/>
+</g>
+<defs>
+<clipPath id="clip0_193_129">
+<rect width="42.9545" height="113" fill="white"/>
+</clipPath>
+<path id="stroke1_193_129" d="M7.07906 49.6422L15.6423 41.0789L27.7526 41.0789L36.3158 49.6422L36.3158 61.7524L27.7526 70.3157L15.6423 70.3157L7.07906 61.7524L7.07906 49.6422Z"/>
+<path id="stroke3_193_129" d="M12.0234 51.7133L17.7134 46.0234L25.7602 46.0234L31.4501 51.7133L31.4501 59.7601L25.7602 65.4501L17.7134 65.4501L12.0234 59.7601L12.0234 51.7133Z"/>
+</defs>
+</svg>

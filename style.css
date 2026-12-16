@@ -1,0 +1,1214 @@
+/* ==================== COULEURS ==================== */
+:root {
+  --noir: #04010f;
+  --nuit: #0e072d;
+  --indigo: #1e0f61;
+  --violet: #2b2399;
+  --prune: #330833;
+  --jaune: #edd829;
+  --rouge: #ec3434;
+  --turquoise: #4eb9c1;
+  --mauve: #5427b4;
+  --bleu: #3c70f4;
+  --violet-clair: #a82cfc;
+  --rose: #fc64f0;
+  --vert: #80f054;
+  --gris: #bcbcbc;
+  --creme: #f8f4d0;
+  --bleu-fonce: #3028d0;
+  --credit-haut: #261a58;
+  --credit-bas: #1c0e55;
+}
+
+/* ==================== BASE ==================== */
+/* 1rem vaut 10px. Les tailles sont écrites en rem : 8px = 0.8rem */
+/* Mobile First : le style de base est celui de la maquette iPhone (393px) */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 10px;
+}
+
+body {
+  margin: 0;
+  background: var(--noir);
+  color: #fff;
+  font-family: "Archivo Black", "Arial Black", Impact, sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.3;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+a:focus, button:focus {
+  outline: 3px solid var(--jaune);
+  outline-offset: 3px;
+}
+
+.page {
+  position: relative;
+}
+
+.titre-2 {
+  font-family: "Bungee", "Archivo Black", Impact, sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  font-size: 2.4rem;
+  line-height: 1.12;
+  color: #fff;
+  text-shadow: 0 0.3rem 0 rgba(43, 35, 153, 0.9);
+}
+
+/* ==================== EN-TÊTE ==================== */
+.entete {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  justify-content: space-between;
+  height: 4.9rem;
+  background: var(--nuit);
+  overflow: hidden;
+}
+
+.entete-marque {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding-left: 1.2rem;
+  text-decoration: none;
+}
+
+.entete-logo {
+  width: 6.8rem;
+  height: auto;
+}
+
+.entete-titre {
+  font-family: "Bungee", "Archivo Black", Impact, sans-serif;
+  font-size: 1.4rem;
+  color: var(--jaune);
+  white-space: nowrap;
+}
+
+.entete-liens {
+  display: flex;
+}
+
+.entete-bouton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 6rem;
+  height: 4.9rem;
+  font-family: "Bungee", "Archivo Black", Impact, sans-serif;
+  font-size: 1.2rem;
+  color: #fff;
+  text-decoration: none;
+  background: linear-gradient(to right, var(--indigo), var(--nuit));
+  border-top-left-radius: 5rem;
+}
+
+.entete-bouton:hover, .entete-bouton:focus {
+  background: linear-gradient(to right, #3a22b8, var(--nuit));
+}
+
+/* ==================== VITRINE ==================== */
+.vitrine {
+  position: relative;
+  /* la vitrine passe sous l'en-tête pour finir pile en bas de l'écran */
+  height: 100vh;
+  margin-top: -4.9rem;
+  background: var(--nuit);
+}
+
+.vitrine-fond {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 20%;
+}
+
+.vitrine-titre {
+  position: absolute;
+  top: 7rem;
+  right: 2rem;
+  width: 24.7rem;
+  font-family: "Bungee", "Archivo Black", Impact, sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  text-align: right;
+  font-size: 3.4rem;
+  line-height: 3.7rem;
+  color: #fff;
+  -webkit-text-stroke: 0.2rem var(--mauve);
+  paint-order: stroke fill;
+  text-shadow: 0 0.3rem 0 rgba(30, 15, 97, 0.9);
+}
+
+.vitrine-titre .ligne-turquoise {
+  -webkit-text-stroke-color: var(--turquoise);
+}
+
+.vitrine-credit {
+  position: absolute;
+  left: 0.6rem;
+  bottom: 0.8rem;
+  font-family: "Inter", Arial, sans-serif;
+  font-weight: 700;
+  font-size: 0.7rem;
+  text-shadow: 0 1px 3px #000, 0 0 6px #000;
+}
+
+/* ==================== TIERS ==================== */
+.tiers {
+  position: relative;
+  padding-bottom: 6rem;
+  overflow: hidden;
+}
+
+/* pour chaque fond : width = largeur du dessin / largeur entre ses coins du bas, left = recul du coin gauche */
+.tiers-fond {
+  position: absolute;
+  top: 0;
+  left: -0.3%;
+  width: 100.6%;
+  max-width: none;
+  height: 100%;
+}
+
+.tiers-contenu {
+  position: relative;
+  padding: 3.3rem 3.7rem 0 4.4rem;
+}
+
+.tiers .titre-2 {
+  line-height: 2.8rem;
+}
+
+.tiers-intro {
+  margin-top: 1.4rem;
+  font-size: 0.9rem;
+  line-height: 1.2rem;
+}
+
+.liste-tiers {
+  margin-top: 2.8rem;
+  display: grid;
+  gap: 2rem;
+}
+
+.tier {
+  position: relative;
+  display: grid;
+  grid-template-columns: 11.4rem 1fr;
+  column-gap: 3.6rem;
+  align-items: center;
+}
+
+.tier::after {
+  content: "";
+  position: absolute;
+  left: 12.7rem;
+  top: 50%;
+  width: 1.05rem;
+  height: 0.36rem;
+  background: #fff;
+  border-radius: 0.2rem;
+}
+
+.tier-badge {
+  position: relative;
+  height: 4.8rem;
+  border-radius: 1.1rem;
+  overflow: hidden;
+  background: linear-gradient(to right, var(--violet) 27%, var(--prune) 79%);
+}
+
+.tier-nom {
+  position: absolute;
+  left: 2rem;
+  top: 0;
+  height: 100%;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  font-family: "Bungee", "Archivo Black", Impact, sans-serif;
+  font-size: 2.18rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.tier-badge img {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: auto;
+  max-width: none;
+}
+
+.tier-texte {
+  font-size: 0.8rem;
+  line-height: 1rem;
+}
+
+.tier-texte b {
+  color: var(--rouge);
+  font-weight: 400;
+}
+
+/* ==================== FORMATS ==================== */
+.formats {
+  position: relative;
+  z-index: 1;
+  height: 41rem;
+}
+
+.formats-cadre {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.formats-fond {
+  position: absolute;
+  top: 0;
+  left: -5.5%;
+  width: 112.1%;
+  max-width: none;
+  height: 100%;
+}
+
+.formats-pokemon {
+  position: absolute;
+  max-width: none;
+}
+
+.pokemon-carchacrok {
+  left: -1rem;
+  top: 1rem;
+  width: 19rem;
+  height: auto;
+}
+
+.pokemon-felinferno {
+  right: 0;
+  top: 19rem;
+  width: 17rem;
+  height: auto;
+}
+
+.format {
+  position: absolute;
+  z-index: 1;
+  width: 20rem;
+}
+
+.format-bss {
+  right: 2rem;
+  top: 5rem;
+}
+
+.format-vgc {
+  left: 2rem;
+  top: 21rem;
+}
+
+.format .titre-2 {
+  margin-bottom: 0.8rem;
+}
+
+.format p {
+  font-size: 0.8rem;
+  line-height: 1rem;
+}
+
+.format p + p {
+  margin-top: 0.6rem;
+}
+
+/* ==================== STATISTIQUES ==================== */
+.stats {
+  position: relative;
+  padding-top: 2.4rem;
+  padding-bottom: 18rem;
+  background: linear-gradient(180deg, var(--noir) 0, var(--violet) 100%);
+}
+
+.stats-intro {
+  text-align: center;
+}
+
+.stats-intro .titre-2 {
+  max-width: 34rem;
+  margin: 0 auto;
+}
+
+.stats-intro p {
+  max-width: 32rem;
+  margin: 1.8rem auto 0;
+  font-size: 0.8rem;
+  line-height: 1.1rem;
+  text-align: left;
+}
+
+.chronologie {
+  position: relative;
+  margin: 3.4rem 2rem 0 4rem;
+  display: grid;
+  gap: 3.4rem;
+}
+
+.chronologie::before {
+  content: "";
+  position: absolute;
+  left: -0.1rem;
+  top: 0.6rem;
+  bottom: 0.6rem;
+  width: 0.2rem;
+  background: #fff;
+}
+
+.etape {
+  position: relative;
+}
+
+.etape::before {
+  content: "";
+  position: absolute;
+  left: -0.7rem;
+  top: 0.2rem;
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.etape-entete {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-left: 1.4rem;
+}
+
+.etape-date {
+  font-family: "Bungee", "Archivo Black", Impact, sans-serif;
+  font-size: 1.1rem;
+}
+
+.etape-titre {
+  margin-top: 0.2rem;
+  font-family: "Bungee", "Archivo Black", Impact, sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  font-size: 1.1rem;
+  line-height: 1.1;
+}
+
+.etape-pixels {
+  display: flex;
+  gap: 0.4rem;
+  margin-top: -0.6rem;
+}
+
+.etape-pixels img {
+  width: 5.3rem;
+  height: 5.3rem;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.etape-texte {
+  display: grid;
+  gap: 0.7rem;
+  padding-left: 1.4rem;
+  margin-top: 1rem;
+  font-size: 0.8rem;
+  line-height: 1rem;
+}
+
+.graphique {
+  position: relative;
+  margin: 1.2rem -1.5rem 0 0.9rem;
+}
+
+.graphique-image {
+  display: none;
+  width: 100%;
+  height: auto;
+}
+
+/* sur petit écran, le top 20 est en deux images de 10 */
+.graphique-mobile {
+  width: 100%;
+  height: auto;
+}
+
+/* le bouton est posé sur la pastille du graphique, son texte reste invisible */
+.graphique-bouton {
+  position: absolute;
+  top: 0;
+  left: 69%;
+  width: 31%;
+  height: 5%;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  font-size: 0;
+  color: transparent;
+  cursor: pointer;
+}
+
+.graphique-bouton:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* pas d'encadré jaune, le fond clair montre quand même le bouton choisi au clavier */
+.graphique-bouton:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* ==================== DÉTAIL D'UN POKÉMON ==================== */
+.detail {
+  position: relative;
+  margin-top: -18rem;
+  padding: 20rem 0 10rem;
+  overflow: hidden;
+}
+
+.detail-fond {
+  position: absolute;
+  top: 0;
+  left: -22.3%;
+  width: 129.3%;
+  max-width: none;
+  height: 100%;
+}
+
+.detail-contenu {
+  position: relative;
+}
+
+.detail-entete {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  text-align: center;
+}
+
+.detail-entete .titre-2 {
+  max-width: 27rem;
+}
+
+.detail-grille {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.3rem;
+  margin: 1.8rem 1rem 0;
+}
+
+.pastille {
+  width: 2.2rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out;
+}
+
+.pastille img {
+  width: 100%;
+  height: auto;
+}
+
+.pastille:hover {
+  transform: translateY(-0.3rem);
+}
+
+.pastille.active {
+  outline: 0.2rem solid var(--jaune);
+  outline-offset: 0.2rem;
+}
+
+.detail-carte {
+  margin: 2.4rem 1.2rem 0;
+}
+
+.detail-carte img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.8rem;
+}
+
+/* ==================== À PROPOS ==================== */
+.apropos {
+  position: relative;
+  padding: 10rem 0 2rem;
+}
+
+.apropos-mascotte {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  z-index: -1;
+  transform: translate(-50%, 60%);
+  width: 20rem;
+  max-width: none;
+  height: auto;
+}
+
+.apropos .titre-2 {
+  text-align: center;
+}
+
+.apropos-texte {
+  display: grid;
+  gap: 1rem;
+  margin: 1.6rem 1.8rem 0;
+  font-size: 0.9rem;
+  line-height: 1.2rem;
+}
+
+/* ==================== AUTEURS ==================== */
+.auteurs {
+  padding: 2.6rem 0 3.6rem;
+}
+
+.auteurs .titre-2 {
+  text-align: center;
+  color: var(--creme);
+}
+
+.auteurs-cartes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 1.8rem;
+}
+
+.carte-lien {
+  display: block;
+  width: 26rem;
+}
+
+.carte-lien img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.3s ease-in-out;
+}
+
+.carte-lien:hover img, .carte-lien:focus img {
+  transform: scale(1.04);
+}
+
+/* ==================== CRÉDIT ==================== */
+/* 14.4vw = hauteur de la bande à damiers du fond, noire derrière les carrés transparents */
+.credit {
+  position: relative;
+  z-index: 0;
+  padding: 18vw 0 12rem;
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--noir) 14.4vw, var(--credit-haut) 14.4vw, var(--credit-bas) 100%);
+}
+
+.credit-fond {
+  position: absolute;
+  z-index: -2;
+  top: 0;
+  left: -11.5%;
+  width: 123.7%;
+  max-width: none;
+  height: auto;
+}
+
+.credit-contenu {
+  position: relative;
+  padding: 0 2rem;
+}
+
+.credit-titre {
+  text-align: center;
+}
+
+.mention {
+  margin-top: 2.2rem;
+}
+
+.mention h3 {
+  margin-bottom: 0.8rem;
+  font-family: "Bungee", "Archivo Black", Impact, sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  text-align: center;
+  font-size: 1.4rem;
+}
+
+.mention p, .mention li {
+  font-size: 0.9rem;
+  line-height: 1.2rem;
+}
+
+.mention p + p {
+  margin-top: 0.6rem;
+}
+
+.mention ul {
+  margin-top: 0.4rem;
+}
+
+.mention li::before {
+  content: "- ";
+}
+
+/* texte des assets : un peu plus petit et grisé */
+.mention .liste-assets {
+  font-size: 0.75rem;
+  line-height: 1rem;
+  color: var(--gris);
+}
+
+.mention .liste-assets li {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+/* mots mis en valeur dans les textes */
+.mot-rouge { color: var(--rouge); }
+.mot-jaune { color: var(--jaune); }
+.mot-bleu { color: var(--bleu); }
+.mot-bleu-fonce { color: var(--bleu-fonce); }
+.mot-violet { color: var(--violet-clair); }
+.mot-rose { color: var(--rose); }
+.mot-vert { color: var(--vert); }
+
+.credit-logos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.4rem;
+  margin-top: 2rem;
+}
+
+.credit-logos img:first-child {
+  width: 22rem;
+  height: auto;
+}
+
+.credit-logos img:last-child {
+  width: 12rem;
+  height: auto;
+}
+
+.credit-enfant {
+  position: absolute;
+  z-index: -1;
+  right: 1rem;
+  bottom: 0;
+  width: 15rem;
+  height: auto;
+}
+
+/* ==================== MOUVEMENT RÉDUIT ==================== */
+@media (prefers-reduced-motion: reduce) {
+  .pastille, .carte-lien img {
+    transition: none;
+  }
+}
+
+/* ==================== MOBILE À PARTIR DE 400PX ==================== */
+/* même mise en page que l'iPhone, tout est agrandi en changeant la taille de 1rem */
+@media (min-width: 400px) {
+  html { font-size: 10.1px; }
+}
+
+@media (min-width: 500px) {
+  html { font-size: 12.7px; }
+}
+
+@media (min-width: 600px) {
+  html { font-size: 15.2px; }
+}
+
+@media (min-width: 700px) {
+  html { font-size: 17.8px; }
+}
+
+@media (min-width: 800px) {
+  html { font-size: 20.3px; }
+}
+
+@media (min-width: 900px) {
+  html { font-size: 22.9px; }
+}
+
+@media (min-width: 1000px) {
+  html { font-size: 25.4px; }
+}
+
+/* à partir de 700px : cartes côte à côte et graphique entier */
+@media (min-width: 700px) {
+  .graphique {
+    margin-left: -0.7rem;
+  }
+
+  .graphique-image {
+    display: block;
+  }
+
+  .graphique-mobile {
+    display: none;
+  }
+
+  .graphique-bouton {
+    left: 82.2%;
+    width: 16.3%;
+    height: 10%;
+  }
+
+  .auteurs-cartes {
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.65rem;
+  }
+
+  .carte-lien {
+    width: 10.8rem;
+  }
+}
+
+/* ==================== ORDINATEUR À PARTIR DE 1100PX ==================== */
+/* maquette MacBook Pro 16 (1728px) : 1rem vaut 0.57% de la largeur de l'écran, la page remplit donc toute la largeur */
+@media (min-width: 1100px) {
+  html { font-size: 0.57vw; }
+
+  body {
+    font-size: 2.2rem;
+  }
+
+  .titre-2 {
+    font-size: 6.5rem;
+    text-shadow: 0 0.5rem 0 rgba(43, 35, 153, 0.9);
+  }
+
+  /* ---------- en-tête ---------- */
+  .entete {
+    height: 11.5rem;
+  }
+
+  .entete-marque {
+    gap: 3.8rem;
+    padding-left: 12.3rem;
+  }
+
+  .entete-logo {
+    width: 15.9rem;
+  }
+
+  .entete-titre {
+    font-size: 4.3rem;
+  }
+
+  .entete-liens {
+    margin-right: 1.4rem;
+  }
+
+  .entete-bouton {
+    justify-content: flex-start;
+    width: 25.2rem;
+    height: 11.5rem;
+    padding-left: 6rem;
+    font-size: 3.5rem;
+    border-top-left-radius: 10.9rem;
+  }
+
+  .entete-bouton + .entete-bouton {
+    margin-left: -3.5rem;
+  }
+
+  /* ---------- vitrine ---------- */
+  .vitrine {
+    margin-top: -11.5rem;
+  }
+
+  .vitrine-fond {
+    object-position: 50% 15%;
+  }
+
+  .vitrine-titre {
+    top: 18.7rem;
+    right: 6.5rem;
+    width: 67.3rem;
+    font-size: 9rem;
+    line-height: 10.4rem;
+    -webkit-text-stroke-width: 0.5rem;
+    text-shadow: 0 0.6rem 0 rgba(30, 15, 97, 0.9);
+  }
+
+  .vitrine-credit {
+    left: 2.6rem;
+    bottom: 1.6rem;
+    font-size: 1.8rem;
+  }
+
+  /* ---------- tiers ---------- */
+  .tiers {
+    height: 163.7rem;
+    padding-bottom: 0;
+  }
+
+  .tiers-fond {
+    height: 164.6rem;
+  }
+
+  .tiers-contenu {
+    padding: 14.8rem 15.3rem 0;
+  }
+
+  .tiers .titre-2 {
+    font-size: 8.6rem;
+    line-height: 10.3rem;
+  }
+
+  .tiers-intro {
+    width: 142rem;
+    margin-top: 2.1rem;
+    font-size: 2.3rem;
+    line-height: 3.6rem;
+  }
+
+  .liste-tiers {
+    margin: 11.3rem 0 0 -1.3rem;
+    gap: 0.8rem;
+  }
+
+  .tier {
+    grid-template-columns: 69.7rem 1fr;
+    column-gap: 13.8rem;
+    width: 145.2rem;
+  }
+
+  .tier::after {
+    left: 74.4rem;
+    width: 4.6rem;
+    height: 0.9rem;
+    border-radius: 0.5rem;
+  }
+
+  .tier-badge {
+    height: 12.2rem;
+    border-radius: 5rem;
+  }
+
+  .tier-nom {
+    left: 8.5rem;
+    font-size: 8.6rem;
+  }
+
+  .tier-texte {
+    font-size: 2rem;
+    line-height: 2.5rem;
+  }
+
+  /* ---------- formats ---------- */
+  .formats {
+    height: 111.7rem;
+  }
+
+  .formats-fond {
+    height: 105.3rem;
+  }
+
+  .pokemon-carchacrok {
+    left: 0;
+    top: -5rem;
+    width: 62rem;
+  }
+
+  .pokemon-felinferno {
+    right: 3rem;
+    bottom: auto;
+    top: 54rem;
+    width: 52rem;
+  }
+
+  .format {
+    width: 79.1rem;
+  }
+
+  .format-bss {
+    left: 67.5rem;
+    right: auto;
+    top: 20rem;
+  }
+
+  .format-vgc {
+    left: 30rem;
+    top: 60rem;
+  }
+
+  .format .titre-2 {
+    font-size: 8.6rem;
+    margin-bottom: 1.8rem;
+  }
+
+  .format p {
+    font-size: 2.3rem;
+    line-height: 3.1rem;
+  }
+
+  .format p + p {
+    margin-top: 1.4rem;
+  }
+
+  /* ---------- statistiques ---------- */
+  .stats {
+    margin-top: -9.2rem;
+    padding-top: 20rem;
+    padding-bottom: 30rem;
+  }
+
+  .stats-intro .titre-2 {
+    max-width: 130rem;
+  }
+
+  .stats-intro p {
+    max-width: 131.5rem;
+    margin-top: 3.1rem;
+    font-size: 2.2rem;
+    line-height: 3.1rem;
+  }
+
+  .chronologie {
+    width: 152.7rem;
+    margin: 10rem 0 0 12.8rem;
+    gap: 6rem;
+  }
+
+  .chronologie::before {
+    left: -0.4rem;
+    top: 2.6rem;
+    bottom: 2.6rem;
+    width: 0.8rem;
+    border-radius: 0.4rem;
+  }
+
+  .etape::before {
+    left: -2.65rem;
+    top: 1.4rem;
+    width: 5.3rem;
+    height: 5.3rem;
+    box-shadow: 0 0 0 0.8rem var(--nuit);
+  }
+
+  .etape-entete {
+    padding-left: 5.3rem;
+  }
+
+  .etape-date {
+    font-size: 2.9rem;
+  }
+
+  .etape-titre {
+    margin-top: 0.4rem;
+    font-size: 4rem;
+  }
+
+  .etape-pixels {
+    gap: 0.8rem;
+    margin-top: -0.8rem;
+  }
+
+  .etape-pixels img {
+    width: 14rem;
+    height: 14rem;
+  }
+
+  .etape-texte {
+    gap: 1.8rem;
+    padding-left: 5.3rem;
+    margin-top: 2rem;
+    font-size: 2rem;
+    line-height: 2.6rem;
+  }
+
+  .graphique {
+    margin: 3.4rem 0 0 -4rem;
+  }
+
+  /* ---------- détail ---------- */
+  .detail {
+    margin-top: -30rem;
+    padding: 52rem 0 30rem;
+  }
+
+  .detail-entete {
+    gap: 4rem;
+  }
+
+  .detail-entete .titre-2 {
+    max-width: 100rem;
+  }
+
+  .detail-grille {
+    width: 162rem;
+    margin: 6rem auto 0;
+    gap: 0.6rem;
+  }
+
+  .pastille {
+    width: 5.6rem;
+  }
+
+  .pastille:hover {
+    transform: translateY(-0.8rem);
+  }
+
+  .pastille.active {
+    outline-width: 0.4rem;
+    outline-offset: 0.2rem;
+  }
+
+  .detail-carte {
+    width: 94rem;
+    margin: 7rem auto 0;
+  }
+
+  .detail-carte img {
+    border-radius: 2.4rem;
+  }
+
+  /* ---------- à propos ---------- */
+  .apropos {
+    padding: 24rem 0 4rem;
+  }
+
+  .apropos-mascotte {
+    width: 65.4rem;
+  }
+
+  .apropos .titre-2 {
+    font-size: 4.3rem;
+  }
+
+  .apropos-texte {
+    width: 125.9rem;
+    gap: 2.2rem;
+    margin: 6rem auto 0;
+    font-size: 2.3rem;
+    line-height: 3.1rem;
+  }
+
+  /* ---------- auteurs ---------- */
+  .auteurs {
+    padding: 10rem 0 14rem;
+  }
+
+  .auteurs .titre-2 {
+    font-size: 5.8rem;
+  }
+
+  .auteurs-cartes {
+    flex-direction: row;
+    justify-content: center;
+    gap: 8.5rem;
+    margin-top: 6rem;
+  }
+
+  .carte-lien {
+    width: 45.6rem;
+  }
+
+  /* ---------- crédit ---------- */
+  .credit {
+    padding: 20vw 0 20rem;
+  }
+
+  .credit-contenu {
+    padding: 0 11rem 0 17rem;
+  }
+
+  .credit-titre {
+    font-size: 4.3rem;
+    text-align: left;
+  }
+
+  .mention {
+    margin-top: 6rem;
+  }
+
+  .mention h3 {
+    margin-bottom: 1.8rem;
+    font-size: 2.9rem;
+    text-align: left;
+  }
+
+  .mention p, .mention li {
+    font-size: 1.8rem;
+    line-height: 2.6rem;
+  }
+
+  .mention p + p {
+    margin-top: 1.4rem;
+  }
+
+  .mention ul {
+    margin-top: 1rem;
+  }
+
+  .mention .liste-assets,
+  .mention .liste-assets li {
+    font-size: 1.5rem;
+    line-height: 2.2rem;
+  }
+
+  .credit-logos {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 14rem;
+    margin-top: 6rem;
+  }
+
+  .credit-logos img:first-child {
+    width: 52rem;
+  }
+
+  .credit-logos img:last-child {
+    width: 30rem;
+  }
+
+  .credit-enfant {
+    right: 6rem;
+    width: 32rem;
+  }
+}

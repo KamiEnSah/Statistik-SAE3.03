@@ -6,7 +6,7 @@
 
 **Statistik** est un projet universitaire dédié à la visualisation et à l'analyse de données statistiques liées à l'univers compétitif de Pokémon.
 
-Le projet exploite les statistiques d'utilisation publiées par [Smogon University](https://www.smogon.com/) afin d'étudier les usages des Pokémon dans différents formats compétitifs.
+Le projet exploite les statistiques d'utilisation publiées par [Smogon University](https://www.smogon.com/) afin d'étudier les usages des Pokémon dans Pokémon Champions en fonction des règlements et des formats.
 
 ## Table des matières
 

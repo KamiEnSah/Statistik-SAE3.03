@@ -35,17 +35,6 @@ Ce projet n'étudie que les formats proposés par Pokémon Champions soit donc l
 Les données utilisées proviennent de [Smogon University](https://www.smogon.com/), une communauté spécialisée dans la scène compétitive Pokémon qui publie notamment des statistiques d'utilisation par format.
 Nous ne sommes pas affilié à Smogon.
 
-## Fonctionnalités
-
-Les fonctionnalités du projet ont pour objectif de permettre :
-
-- L'exploitation de données statistiques en volume.
-- La représentation visuelle des statistiques d'utilisation.
-- L'analyse des tendances d'utilisation des Pokémon.
-- La comparaison des données entre les formats étudiés.
-
-*Cette section sera mise à jour au fur et à mesure de l'implémentation des fonctionnalités.*
-
 
 ## Contexte académique
 

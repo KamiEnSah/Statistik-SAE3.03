@@ -2,7 +2,7 @@
 
 ![Purpose](https://img.shields.io/badge/purpose-data%20visualization-purple)
 ![Domain](https://img.shields.io/badge/domain-Pok%C3%A9mon-red)
-![Academic Project](https://img.shields.io/badge/type-academic%20project-lightgrey)
+![Status](https://img.shields.io/badge/Status-Academic%20Project-blue)
 
 **Statistik** est un projet universitaire dédié à la visualisation et à l'analyse de données statistiques liées à l'univers compétitif de Pokémon.
 
